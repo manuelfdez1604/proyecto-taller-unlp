@@ -1,0 +1,32 @@
+app/out/app/vendor/lvgl/src/draw/lv_img_buf.o: \
+ app/vendor/lvgl/src/draw/lv_img_buf.c \
+ app/vendor/lvgl/src/draw/lv_img_buf.h \
+ app/vendor/lvgl/src/draw/../misc/lv_color.h \
+ app/vendor/lvgl/src/draw/../misc/../lv_conf_internal.h \
+ app/vendor/lvgl/src/draw/../misc/../lv_conf_kconfig.h app/inc/lv_conf.h \
+ app/vendor/lvgl/src/draw/../misc/lv_assert.h \
+ app/vendor/lvgl/src/draw/../misc/lv_log.h \
+ app/vendor/lvgl/src/draw/../misc/lv_types.h \
+ app/vendor/lvgl/src/draw/../misc/lv_mem.h \
+ app/vendor/lvgl/src/draw/../misc/lv_math.h \
+ app/vendor/lvgl/src/draw/../misc/lv_area.h \
+ app/vendor/lvgl/src/draw/lv_draw_img.h \
+ app/vendor/lvgl/src/draw/lv_img_decoder.h \
+ app/vendor/lvgl/src/draw/../lv_conf_internal.h \
+ app/vendor/lvgl/src/draw/../misc/lv_fs.h \
+ app/vendor/lvgl/src/draw/../misc/lv_types.h \
+ app/vendor/lvgl/src/draw/../misc/lv_style.h \
+ app/vendor/lvgl/src/draw/../misc/../font/lv_font.h \
+ app/vendor/lvgl/src/draw/../misc/../font/../lv_conf_internal.h \
+ app/vendor/lvgl/src/draw/../misc/../font/lv_symbol_def.h \
+ app/vendor/lvgl/src/draw/../misc/../font/../misc/lv_area.h \
+ app/vendor/lvgl/src/draw/../misc/lv_color.h \
+ app/vendor/lvgl/src/draw/../misc/lv_area.h \
+ app/vendor/lvgl/src/draw/../misc/lv_anim.h \
+ app/vendor/lvgl/src/draw/../misc/lv_txt.h \
+ app/vendor/lvgl/src/draw/../misc/lv_printf.h \
+ app/vendor/lvgl/src/draw/../misc/lv_bidi.h \
+ app/vendor/lvgl/src/draw/../misc/lv_style_gen.h \
+ app/vendor/lvgl/src/draw/../misc/lv_math.h \
+ app/vendor/lvgl/src/draw/../misc/lv_log.h \
+ app/vendor/lvgl/src/draw/../misc/lv_mem.h
